@@ -26,4 +26,4 @@ Then from your app, you can link everything in:
 npm link enact-core enact-ui enact-i18n enact-spotlight enact-moonstone
 ```
 
-**Note:** Mac users need to use `sudo ...` for the link command.  That means your root account needs the same SSH keys as your repo user to complete successfully.
+**Note:** Mac users need to use `sudo ...` for the link command.  That means your root account's SSH need to be added.
