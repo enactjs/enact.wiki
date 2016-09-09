@@ -27,3 +27,9 @@ npm link enact-core enact-ui enact-i18n enact-spotlight enact-moonstone
 ```
 
 **Note:** Mac users need to use `sudo ...` for the link command.  That means your root account's SSH need to be added.
+
+# Troubleshooting
+
+## Node/NPM versions
+
+Noticing some intermittent errors depending on your node/npm version. We've seen it work with node 4.4.7 and npm 2.15.8 and node 6.5.0 and npm 3.10.3. Worth trying if you're seeing errors on bootstrap.
