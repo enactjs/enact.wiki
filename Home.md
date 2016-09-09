@@ -2,7 +2,7 @@
 
 ```shell
 # clone the repo!
-git clone enyojs/enact
+git clone git@github.com:enyojs/enact.git
 # move in
 cd enact
 # we're using git flow so develop is our working branch
