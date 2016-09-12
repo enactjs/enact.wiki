@@ -26,7 +26,7 @@ Then from your app, you can link everything in:
 npm link enact-core enact-ui enact-i18n enact-spotlight enact-moonstone
 ```
 
-**Note:** Mac users need to use `sudo ...` for the link command.  That means your root account's SSH need to be added.
+**Note:** Mac users may need to use `sudo ...` for the link command.  That means your root account's SSH keys need to be configured appropriately (using node v5.8.0 and npm v3.8.6 seem to eliminate the need to use sudo).
 
 # Troubleshooting
 
