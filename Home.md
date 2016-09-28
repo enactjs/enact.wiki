@@ -20,10 +20,11 @@ You'll probably want to `npm link` the enact modules into your app (e.g. rigby).
 npm run lerna -- exec -- npm link
 ```
 
-Then from your app, you can link everything in:
+Then from your app, you can link everything in and then install dependencies:
 
 ```shell
 npm link @enact/core @enact/ui @enact/i18n @enact/spotlight @enact/moonstone
+npm install
 ```
 
 # Troubleshooting
